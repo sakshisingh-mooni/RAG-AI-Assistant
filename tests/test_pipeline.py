@@ -48,7 +48,7 @@ _cfg_stub.cfg = types.SimpleNamespace(
     groq_api_key="x", pinecone_api_key="x", pinecone_index="x",
     chunk_size=1000, chunk_overlap=100, retriever_k=5, retriever_fetch_k=20,
     llm_temperature=0.3, llm_max_tokens=1000,
-    embedding_model="all-MiniLM-L6-v2", llm_model="llama-3.3-70b-versatile",
+    embedding_model="all-MiniLM-L6-v2", llm_model="openai/gpt-oss-120b",
 )
 
 # Set required attributes on stubs so pipeline module-level code doesn't crash

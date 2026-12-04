@@ -1,0 +1,11 @@
+{
+  "faithfulness": 0.875,
+  "answer_relevancy": 0.8473,
+  "context_recall": 1.0,
+  "n_questions": 3,
+  "pdf": "sample_data/WHO_guidelines.pdf",
+  "chunk_size": 1000,
+  "chunk_overlap": 100,
+  "retriever_k": 5,
+  "llm_temperature": 0.3
+}

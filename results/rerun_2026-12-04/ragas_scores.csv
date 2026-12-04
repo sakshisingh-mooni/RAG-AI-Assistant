@@ -1,0 +1,4 @@
+user_input,faithfulness,answer_relevancy,context_recall
+When should long-acting insulin analogues be considered?,1.0,0.9357,1.0
+What GRADE methodology was used for evidence assessment?,0.75,0.6589,1.0
+What are the resource and cost considerations for insulin in low-resource settings?,,0.9472,
